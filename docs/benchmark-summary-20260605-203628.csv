@@ -1,0 +1,4 @@
+layer,measured_rounds,parallelism_policy,workers,avg_time_total_s,median_time_total_s,stddev_time_total_s,avg_cpu_total_s,median_cpu_total_s,stddev_cpu_total_s,avg_throughput_tps,median_throughput_tps,stddev_throughput_tps,flaky_runs,flakiness_pct,pass_rate_pct
+unit,30,serial,1,0.600,0.588,0.036,0.608,0.595,0.036,10.030,10.204,0.565,0,0.00,100.00
+integration,30,serial,1,0.572,0.560,0.029,0.581,0.570,0.030,5.258,5.357,0.258,0,0.00,100.00
+e2e,30,serial,1,4.728,4.720,0.077,3.183,3.170,0.099,0.635,0.635,0.010,0,0.00,100.00

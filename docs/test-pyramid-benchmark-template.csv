@@ -1,10 +1,7 @@
-rodada,camada,suite,fluxo,testes_total,testes_pass,testes_fail,tempo_total_s,tempo_medio_s,desvio_padrao_s,flakiness_pct,setup_min,manutencao_min,observacoes
-1,unit,test_ticket_service,compra_ingresso_fim_a_fim_equivalente,6,6,0,0.04,0.0067,0.0012,0.0,5,10,
-1,integration,test_payment_integration,compra_ingresso_fim_a_fim_equivalente,3,3,0,0.02,0.0067,0.0010,0.0,10,20,
-1,e2e,ticketing.spec,compra_ingresso_fim_a_fim_equivalente,3,3,0,2.70,0.90,0.12,0.0,20,35,
-2,unit,,,,,,,,,,,,
-2,integration,,,,,,,,,,,,
-2,e2e,,,,,,,,,,,,
-3,unit,,,,,,,,,,,,
-3,integration,,,,,,,,,,,,
-3,e2e,,,,,,,,,,,,
+global_round,phase,measured_round,layer,suite,flow,parallelism_policy,workers,tests_total,tests_pass,tests_fail,time_total_s,cpu_total_s,throughput_tps,command_exit_code,notes
+1,warmup,0,unit,test_ticket_service,ticket_purchase_end_to_end_equivalent,serial,1,6,6,0,1.204,1.210,4.983,0,ok
+1,warmup,0,integration,test_payment_integration,ticket_purchase_end_to_end_equivalent,serial,1,3,3,0,1.172,1.230,2.560,0,ok
+1,warmup,0,e2e,ticketing.spec,ticket_purchase_end_to_end_equivalent,serial,1,3,3,0,8.899,7.290,0.337,0,ok
+2,measure,1,unit,test_ticket_service,ticket_purchase_end_to_end_equivalent,serial,1,6,6,0,1.292,1.340,4.644,0,ok
+2,measure,1,integration,test_payment_integration,ticket_purchase_end_to_end_equivalent,serial,1,3,3,0,1.227,1.300,2.445,0,ok
+2,measure,1,e2e,ticketing.spec,ticket_purchase_end_to_end_equivalent,serial,1,3,3,0,9.424,8.200,0.318,0,ok
