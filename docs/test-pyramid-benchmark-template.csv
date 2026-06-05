@@ -1,0 +1,10 @@
+rodada,camada,suite,fluxo,testes_total,testes_pass,testes_fail,tempo_total_s,tempo_medio_s,desvio_padrao_s,flakiness_pct,setup_min,manutencao_min,observacoes
+1,unit,test_ticket_service,compra_ingresso_fim_a_fim_equivalente,6,6,0,0.04,0.0067,0.0012,0.0,5,10,
+1,integration,test_payment_integration,compra_ingresso_fim_a_fim_equivalente,3,3,0,0.02,0.0067,0.0010,0.0,10,20,
+1,e2e,ticketing.spec,compra_ingresso_fim_a_fim_equivalente,3,3,0,2.70,0.90,0.12,0.0,20,35,
+2,unit,,,,,,,,,,,,
+2,integration,,,,,,,,,,,,
+2,e2e,,,,,,,,,,,,
+3,unit,,,,,,,,,,,,
+3,integration,,,,,,,,,,,,
+3,e2e,,,,,,,,,,,,

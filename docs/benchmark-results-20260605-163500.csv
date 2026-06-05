@@ -1,0 +1,4 @@
+round,layer,suite,flow,tests_total,tests_pass,tests_fail,time_total_s,command_exit_code,notes
+1,unit,test_ticket_service,ticket_purchase_end_to_end_equivalent,6,6,0,1.002,0,ok
+1,integration,test_payment_integration,ticket_purchase_end_to_end_equivalent,3,3,0,0.982,0,ok
+1,e2e,ticketing.spec,ticket_purchase_end_to_end_equivalent,3,3,0,9.440,0,ok
